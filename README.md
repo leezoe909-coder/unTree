@@ -4,7 +4,7 @@ A rangeland digital twin for Uzbekistan: 24 pasture zones with seasonal conditio
 a rotational-grazing planner, side-by-side pasture comparison, 3D terrain and 360° field
 panoramas, satellite/soil telemetry and a speaking field assistant.
 
-> **Live frontend:** <https://stich101.github.io/hacakton/> — the static build is public, but the
+> **Live frontend:** <https://leezoe909-coder.github.io/unTree/> — the static build is public, but the
 > data comes from the FastAPI backend, which must be deployed separately (see [`DEPLOY.md`](DEPLOY.md)).
 > Without a connected API the app shows *"Seasonal readings are unavailable."*
 

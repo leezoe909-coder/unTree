@@ -4,7 +4,7 @@
 # Docker web service rather than a request-per-invocation serverless function.
 services:
   - type: web
-    name: agropulse-uz-api
+    name: untree-api
     runtime: docker
     plan: free
     region: frankfurt
