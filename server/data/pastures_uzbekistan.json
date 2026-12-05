@@ -235,6 +235,38 @@
       "kind": "demo_fixture",
       "url": null,
       "notes": "Ecologically calibrated seasonal NDVI and forage curves replaceable anytime via the Hackathon Importer."
+    },
+    {
+      "id": "challenge_flood_sardoba",
+      "title": "Challenge 1 — Flood Impact Analysis: Sardoba 2020",
+      "publisher": "UZSPACE Challenge Brief · Karlis Skuja",
+      "kind": "challenge_brief",
+      "url": "/documents/flood-impact-analysis-sardoba.pdf",
+      "notes": "Reference brief, not measured data. Sardoba Dam Breach (1 May 2020); Sentinel-1A pre 23 Apr vs post 5 May 2020; EPSG:32642. Required outputs: new flood area, exposed cropland, exposed drivable/all roads by OSM class, 36 validation points."
+    },
+    {
+      "id": "challenge_illegal_construction",
+      "title": "Challenge 2 — Construction Change Review: New Tashkent",
+      "publisher": "UZSPACE Challenge Brief · Matīss Reinšmits",
+      "kind": "challenge_brief",
+      "url": "/documents/illegal-construction-monitoring-tashkent.pdf",
+      "notes": "Reference brief, not measured data. Sentinel-2B 17 Aug 2023 vs 16 Aug 2025, ~527 km², EPSG:32642, 1,000 m² MMU, 26 validation points. Every alert status must be requires_review — never illegal or unpermitted."
+    },
+    {
+      "id": "challenge_urban_heat_islands",
+      "title": "Challenge 3 — Urban Heat Islands: Tashkent LST",
+      "publisher": "UZSPACE Challenge Brief · Konstantin Kan",
+      "kind": "challenge_brief",
+      "url": "/documents/urban-heat-islands-tashkent.pdf",
+      "notes": "Reference brief, not measured data. Landsat 8/9 Collection 2 L2 LST (ST_B10), district statistics, hotspot persistence and relationships with NDVI, NDBI, building density, roads and water. LST is not air temperature."
+    },
+    {
+      "id": "challenge_deforestation",
+      "title": "Challenge 4 — Deforestation Detection: Zaamin & Bostanlyk",
+      "publisher": "UZSPACE Challenge Brief · Abrorbek Saidov",
+      "kind": "challenge_brief",
+      "url": "/documents/deforestation-detection-uzbekistan.pdf",
+      "notes": "Reference brief, not measured data. Detect 0.1–0.5 ha forest loss 2018–2025, date events and classify probable cause. Sentinel-2/Landsat, Hansen GFC, GLAD/RADD, Dynamic World, Sentinel-1, NASA FIRMS, Copernicus DEM; ≥50 validation points."
     }
   ],
   "pastures": [

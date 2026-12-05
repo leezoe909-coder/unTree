@@ -12,6 +12,9 @@ export function formatSourceKind(raw: string | null | undefined, lang: Lang): st
   }
   if (k === 'geojson') return 'GeoJSON'
   if (k === 'csv') return 'CSV'
+  if (k === 'challenge_brief') {
+    return lang === 'uz' ? 'Vazifa brifi' : lang === 'ru' ? 'Бриф задачи' : 'Challenge brief'
+  }
   return raw || (lang === 'uz' ? 'Lokal ma’lumot' : lang === 'ru' ? 'Локальный набор' : 'Local dataset')
 }
 

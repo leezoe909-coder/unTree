@@ -7,6 +7,7 @@ import {
   CalendarClock,
   Compass,
   Database,
+  FileText,
   Home,
   Info,
   Map as MapIcon,
@@ -53,6 +54,7 @@ const SIDEBAR_GROUPS: { groupKey: string; items: SidebarItem[] }[] = [
     groupKey: 'nav.groupSystem',
     items: [
       { to: '/sources', testId: 'nav-sources', labelKey: 'nav.sources', icon: Database },
+      { to: '/challenges', testId: 'nav-challenges', labelKey: 'nav.challenges', icon: FileText },
       { to: '/about', testId: 'nav-about', labelKey: 'nav.about', icon: Info },
       { to: '/settings', testId: 'nav-settings', labelKey: 'nav.settings', icon: Settings },
       { to: '/admin', testId: 'nav-admin', labelKey: 'nav.admin', icon: Shield },

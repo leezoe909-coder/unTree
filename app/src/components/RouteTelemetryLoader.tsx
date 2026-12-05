@@ -8,7 +8,7 @@ import { asset } from '../lib/asset'
 const pages: Record<string, string> = {
   '/': 'nav.overview', '/map': 'nav.map', '/field': 'nav.field', '/vision': 'nav.vision',
   '/lab': 'nav.lab', '/hub': 'nav.hub', '/admin': 'nav.admin', '/settings': 'nav.settings',
-  '/sources': 'extra.sourcesTitle', '/about': 'extra.aboutTitle',
+  '/sources': 'extra.sourcesTitle', '/challenges': 'challenges.title', '/about': 'extra.aboutTitle',
   '/planner': 'extra.plannerTitle', '/compare': 'extra.compareTitle',
 }
 

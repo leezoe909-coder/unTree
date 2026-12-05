@@ -10,6 +10,10 @@ panoramas, satellite/soil telemetry and a speaking field assistant.
 
 > **Data status:** `uz-pasture-v2.0`, flagged `demo`. Readings are modelled preview values, not
 > official measurements. The app states this in-product on *Data & Sources*.
+>
+> **Challenge briefs:** the four UZSPACE task PDFs are reference specifications, not measured
+> datasets. They are available under `/challenges`; actual data packs still need separate download
+> and processing.
 
 ## Features
 
@@ -24,6 +28,7 @@ panoramas, satellite/soil telemetry and a speaking field assistant.
 | `/vision` | Photo-based pasture diagnosis (Gemini vision, optional) |
 | `/hub` | Climate and herd analytics, innovation endpoints |
 | `/sources` | Dataset version, coverage and source disclosures |
+| `/challenges` | Downloadable UZSPACE challenge briefs: flood, construction review, urban heat and deforestation |
 
 ## Stack
 

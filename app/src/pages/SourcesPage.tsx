@@ -1,7 +1,9 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { motion } from 'motion/react'
-import { AlertTriangle, CheckCircle2, Database, Eye, RotateCcw, Upload } from 'lucide-react'
+import { AlertTriangle, CheckCircle2, Database, Eye, FileText, RotateCcw, Upload } from 'lucide-react'
 import { api, type IngestPreviewResult } from '../lib/api'
+import { asset } from '../lib/asset'
 import { formatSourceKind } from '../lib/formatLabels'
 import { usePrefs } from '../lib/prefs'
 import { useApp } from '../lib/store'
@@ -106,12 +108,30 @@ export function SourcesPage() {
               <strong style={{ fontSize: '0.96rem', display: 'block', marginBottom: 6 }}>{sourceLabel(`sources.${src.id}.title`, src.title)}</strong>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>{sourceLabel(`sources.${src.id}.notes`, src.notes)}</div>
               {src.url && (
-                <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginTop: 8, wordBreak: 'break-all' }}>
+                <a
+                  href={asset(src.url)}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ display: 'block', fontSize: '0.7rem', color: '#7dd3fc', fontFamily: 'var(--font-mono)', marginTop: 8, wordBreak: 'break-all' }}
+                >
                   {src.url}
-                </div>
+                </a>
               )}
             </div>
           ))}
+        </section>
+
+        <section className="glass-surface" data-testid="challenge-briefs-link" style={{ padding: 20 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+            <FileText size={18} color="#fbbf24" />
+            <strong style={{ fontSize: '1.02rem' }}>{t('challenges.libraryTitle')}</strong>
+          </div>
+          <p style={{ margin: '0 0 12px', fontSize: '0.84rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
+            {t('challenges.libraryBody')}
+          </p>
+          <Link className="btn-secondary" to="/challenges">
+            <FileText size={14} /> {t('challenges.openLibrary')}
+          </Link>
         </section>
 
         {/* Inline Hackathon Uploader */}

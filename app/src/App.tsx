@@ -18,6 +18,7 @@ const DemoTourOverlay = lazy(() => import('./components/DemoTourOverlay').then((
 const NuraSneakyReminder = lazy(() => import('./components/NuraSneakyReminder').then((m) => ({ default: m.NuraSneakyReminder })))
 const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })))
 const AdminDashboardPage = lazy(() => import('./pages/AdminDashboardPage').then((m) => ({ default: m.AdminDashboardPage })))
+const ChallengeBriefsPage = lazy(() => import('./pages/ChallengeBriefsPage').then((m) => ({ default: m.ChallengeBriefsPage })))
 const ComparePage = lazy(() => import('./pages/ComparePage').then((m) => ({ default: m.ComparePage })))
 const ConditionsPage = lazy(() => import('./pages/ConditionsPage').then((m) => ({ default: m.ConditionsPage })))
 const Field360Page = lazy(() => import('./pages/Field360Page').then((m) => ({ default: m.Field360Page })))
@@ -122,6 +123,7 @@ function AgroPulseShell() {
             <Route path="/planner" element={<PlannerPage />} />
             <Route path="/compare" element={<ComparePage />} />
             <Route path="/sources" element={<SourcesPage />} />
+            <Route path="/challenges" element={<ChallengeBriefsPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="*" element={<HomePage coverReady={coverReady} />} />
             </Routes>
